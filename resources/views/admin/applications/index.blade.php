@@ -3,7 +3,7 @@
 @section('title', 'Панель администратора')
 
 @section('content')
-    <h1 class="h4 mb-4">Все заявки</h1>
+    <h1 class="mb-4">Все заявки</h1>
 
     <div class="table-responsive">
         <table class="table table-hover align-middle bg-white shadow-sm">

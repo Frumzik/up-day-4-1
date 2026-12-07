@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title') — {{ config('app.name') }}</title>
     <link rel="stylesheet" href="{{ asset('vendor/bootstrap/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
-<body class="bg-body-tertiary">
-<nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
+<body>
+<nav class="navbar navbar-expand-md" data-bs-theme="dark">
     <div class="container">
         <a class="navbar-brand fw-semibold" href="{{ route('home') }}">{{ config('app.name') }}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
